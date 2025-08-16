@@ -1,0 +1,82 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor and IDE Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*~
+*.swp
+*.swo
+.vim/
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.cache
+*.bak
+*.backup
+*~
+
+# Node.js (if using build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build and Distribution
+dist/
+build/
+.sass-cache/
+*.css.map
+*.js.map
+
+# Environment and Config Files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+config.local.js
+
+# Archive Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Image Editing Files
+*.psd
+*.ai
+*.sketch
+*.fig
+*.xd
+
+# Documentation
+*.md~
+.markdown-cache/
+
+# Local Development
+.htaccess.local
+robots.txt.local
+
+# GitHub Pages
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# Misc
+*.orig
+.coverage
+coverage/

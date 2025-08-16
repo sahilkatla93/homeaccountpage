@@ -1,0 +1,32 @@
+Welcome to our Tech Consultancy – your one-stop solution for cutting-edge software and AI development. We're not just freelancers; we are a team of highly skilled technologists and problem solvers with deep expertise across the full technology stack – from Machine Learning and Generative AI to scalable system design, cloud infrastructure, and modern web development.
+
+We specialize in building robust, intelligent, and scalable solutions that power real-world applications. Whether you're a startup building your MVP or an enterprise optimizing a complex pipeline, we've got you covered.
+
+What We Do:
+Machine Learning & AI: End-to-end ML pipeline design, Deep Neural Networks, LLMs, Generative AI, RAG pipelines, Agentic AI, and Model-Context Protocol (MCP).
+
+Prompt Engineering & LLM Deployment: Custom workflows for GPT-based models, fine-tuning, optimization, and inference on GPU (CUDA).
+
+Backend Engineering: Microservices and APIs using Python, FastAPI, Flask, Django, Node.js with scalable and secure design principles.
+
+Frontend & Full Stack Development: Clean, interactive, and responsive applications using React and modern JS stacks.
+
+Big Data & Distributed Systems: PySpark, Databricks, and real-time data engineering pipelines.
+
+DevOps & MLOps: Docker, Kubernetes, CI/CD, model serving, and environment management for smooth productionization.
+
+Cloud Infrastructure: Deployments on AWS and Azure with infrastructure-as-code, security, and cost optimization.
+
+Tech Stack:
+Languages & Frameworks: Python, Java, PySpark, TensorFlow, PyTorch, FastAPI, Django, Flask, React, Node.js
+AI/ML Tools: CUDA, HuggingFace Transformers, OpenAI APIs, TensorRT, LangChain, RAG, MCP, Agentic AI
+Cloud & DevOps: AWS, Azure, Docker, Kubernetes, Databricks
+
+Database & Storage: PostgreSQL, MongoDB, Redis, S3, Delta Lake
+
+Why Work With Us?
+Full-spectrum expertise – from algorithm design to production deployment
+Clear communication and agile delivery
+Proven track record with scalable, performant solutions
+Flexible engagement models – individual contributors or end-to-end teams
+Let’s bring your vision to life with the right blend of technology, intelligence, and execution.
